@@ -33,7 +33,14 @@ To set up the necessary environment for running the project, follow these steps:
 
 Directly download our preprocessed feature from [here](https://drive.google.com/file/d/15-RGCdBNkAZy1chCYSrIRcSgcFJBHdtO/view?usp=drive_link) into ./data folder.
 
-To test with our pretrained models, please download the weights from [here](https://drive.google.com/file/d/1Y7ayqi_piClcP1eW_HI9uxnVPuLtiyF1/view?usp=drive_link) (Google Drive) and place them into ./experiments folder.
+Download the [pretrained weights](https://drive.google.com/file/d/1Y7ayqi_piClcP1eW_HI9uxnVPuLtiyF1/view?usp=drive_link) and arrange the files under the project root. The default evaluation configurations expect these paths:
+
+| Checkpoint | Path |
+| --- | --- |
+| VQ-VAE | `experiments/sep_vqvae/ckpt/epoch_500.pt` |
+| GPT | `experiments/cc_motion_gpt/ckpt/epoch_250.pt` |
+
+GPT evaluation also loads the VQ-VAE checkpoint, so keep both files in place.
 
 ## Directory Structure
 
